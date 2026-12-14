@@ -5,7 +5,7 @@ go 1.27.0
 tool gotest.tools/gotestsum
 
 require (
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	golang.org/x/tools v0.53.0
 )
 
